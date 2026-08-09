@@ -1,0 +1,6 @@
+{
+  "name": "SK & SK Chemicals B2B Multi-Profile App",
+  "description": "Multi-profile e-commerce & ERP application for sanitization products in Bihar (Darbhanga, Madhubani, Supaul) with wholesale/retail pricing tiers, OTP verification, pincode serviceability, staff dispatch, and Gemini AI security audit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
